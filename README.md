@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Cabeçalho animado -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:022c07,100:0da11f&height=220&section=header&text=Allan%20Leal&fontSize=64&fontColor=33ff4f&fontAlignY=38&animation=twinkling&desc=Desenvolvedor%20de%20Software%20J%C3%BAnior%20%C2%B7%20Backend%20%26%20Dados&descSize=20&descColor=c9d1d9&descAlignY=60" width="100%" alt="Allan Leal — Desenvolvedor de Software Júnior" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:022c07,100:0da11f&height=220&section=header&text=Allan%20Leal&fontSize=64&fontColor=33ff4f&fontAlignY=38&animation=twinkling&desc=Desenvolvedor%20de%20Software%20J%C3%BAnior%20%C2%B7%20Backend%20e%20Dados&descSize=20&descColor=c9d1d9&descAlignY=60" width="100%" alt="Allan Leal — Desenvolvedor de Software Júnior" />
 
 <!-- Texto digitando -->
 <a href="https://git.io/typing-svg">
