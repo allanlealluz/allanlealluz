@@ -1,27 +1,24 @@
 <div align="center">
 
 <!-- Cabeçalho animado -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:022c07,100:0da11f&height=220&section=header&text=Allan%20Leal&fontSize=64&fontColor=33ff4f&fontAlignY=38&animation=twinkling&desc=Desenvolvedor%20de%20Software%20J%C3%BAnior%20%C2%B7%20Backend%20e%20Dados&descSize=20&descColor=c9d1d9&descAlignY=60" width="100%" alt="Allan Leal — Desenvolvedor de Software Júnior" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:022c07,100:0da11f&height=220&section=header&text=Allan%20Leal&fontSize=64&fontColor=33ff4f&fontAlignY=38&animation=twinkling&desc=Desenvolvedor%20de%20Software%20J%C3%BAnior%20%C2%B7%20Backend%2C%20Dados%20e%20Front-end&descSize=20&descColor=c9d1d9&descAlignY=60" width="100%" alt="Allan Leal — Desenvolvedor de Software Júnior" />
 
 <!-- Texto digitando -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=33FF4F&center=true&vCenter=true&width=780&height=60&lines=Ol%C3%A1%2C%20eu%20sou%20Allan%20Leal;Desenvolvedor%20de%20Software%20J%C3%BAnior;Backend%20com%20Java%2C%20Spring%20Boot%2C%20Node.js%20e%20Python;Cursando%20DSM%20na%20FATEC%20%C2%B7%20T%C3%A9cnico%20pelo%20SENAI;Aberto%20a%20est%C3%A1gio%20e%20posi%C3%A7%C3%B5es%20j%C3%BAnior" alt="Apresentação animada" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=33FF4F&center=true&vCenter=true&width=780&height=60&lines=Ol%C3%A1%2C%20eu%20sou%20Allan%20Leal;Backend%20com%20Java%2C%20Spring%20Boot%2C%20Python%20e%20Node.js;Front-end%20com%20React%20e%20TypeScript;Cursando%20DSM%20na%20FATEC%20%C2%B7%20T%C3%A9cnico%20pelo%20SENAI;Aberto%20a%20est%C3%A1gio%20e%20posi%C3%A7%C3%B5es%20j%C3%BAnior" alt="Apresentação animada" />
 </a>
 
 <br/>
 
-<!-- Formação, experiência e conquistas -->
 <img src="https://img.shields.io/badge/FATEC-Desenvolvimento%20de%20Software-b31b1b?style=for-the-badge&labelColor=022c07" alt="FATEC — Desenvolvimento de Software Multiplataforma" />
 <img src="https://img.shields.io/badge/SENAI-T%C3%A9cnico%20em%20Desenvolvimento%20de%20Sistemas-0da11f?style=for-the-badge&labelColor=022c07" alt="SENAI — Técnico em Desenvolvimento de Sistemas" />
 <img src="https://img.shields.io/badge/Metr%C3%B4%20SP-2%20anos-0da11f?style=for-the-badge&labelColor=022c07" alt="Metrô de São Paulo — 2 anos" />
-<img src="https://img.shields.io/badge/Samsung-Innovation%20Campus-1428a0?style=for-the-badge&logo=samsung&logoColor=white&labelColor=022c07" alt="Samsung Innovation Campus" />
 
 <p>
   <img src="https://img.shields.io/badge/OPEN%20TO%20WORK-Est%C3%A1gio%20%2F%20J%C3%BAnior-0da11f?style=for-the-badge&labelColor=022c07" alt="Aberto a estágio e posições júnior" />
-  <a href="https://github.com/allanlealluz?tab=followers">
-    <img src="https://img.shields.io/github/followers/allanlealluz?style=for-the-badge&logo=github&label=Seguidores&color=0da11f&labelColor=022c07" alt="Seguidores no GitHub" />
+  <a href="https://allanlealluz.github.io/allan.github.io/">
+    <img src="https://img.shields.io/badge/Portf%C3%B3lio-online-0da11f?style=for-the-badge&logo=githubpages&labelColor=022c07" alt="Portfólio" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=allanlealluz&style=for-the-badge&color=0da11f&labelColor=022c07&label=VISITAS" alt="Visualizações do perfil" />
 </p>
 
 </div>
@@ -30,15 +27,54 @@
 
 ## 👋 Sobre mim
 
-Desenvolvedor de software em início de carreira, com foco em **backend e dados**. Graduando em **Desenvolvimento de Software Multiplataforma** na **FATEC Zona Sul**, técnico em **Desenvolvimento de Sistemas** pelo **SENAI** e com **2 anos de experiência** como Aprendiz Técnico – Desenvolvimento de Software no **Metrô de São Paulo**.
+Desenvolvedor de software em início de carreira, com foco em **backend e dados** e experiência prática em **front-end com React e TypeScript**. Graduando em **Desenvolvimento de Software Multiplataforma** na **FATEC Zona Sul**, técnico em **Desenvolvimento de Sistemas** pelo **SENAI** e com **2 anos** como Aprendiz Técnico – Desenvolvimento de Software no **Metrô de São Paulo**.
 
-Gosto de entender o problema antes de escrever código: APIs bem modeladas, dados organizados e soluções que resolvem de verdade.
+Gosto de entender o problema antes de escrever código: APIs bem modeladas, estado previsível e soluções que resolvem de verdade.
 
-- 💼 Experiência corporativa no **Metrô de São Paulo**, com **Java, Spring Boot e ReactJS**
 - 🎯 Foco atual em **backend**, **APIs REST** e **modelagem de dados**
+- 🧪 Costumo entregar com **testes automatizados, CI e deploy** — não só código que roda na minha máquina
 - 🎓 **FATEC Zona Sul** (2024–2027) · **SENAI** (2024–2026) · **Samsung Innovation Campus** (2024)
-- 🚀 Projetos em equipe publicados no GitHub: saúde do idoso, cibersegurança e educação com IA
 - 🤝 Aberto a **estágio** e **posições júnior** em São Paulo ou remoto
+
+---
+
+## 🚀 Projetos em destaque
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/allanlealluz/Beman">🎯 Beman</a></h3>
+      <p><strong>App local-first de rotina, foco e citações.</strong> Funciona offline e sem cadastro; conta e sync entre dispositivos são opcionais. Timer por timestamp (sobrevive a reload e troca de aba), sync <code>last-write-wins</code>, Postgres com RLS, e citações via 4 APIs com cache e fallback.</p>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
+      <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+      <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+      <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" />
+      <img src="https://img.shields.io/badge/Cloudflare%20Pages-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Pages" />
+      <br/>
+      <a href="https://beman.pages.dev"><strong>▶ testar no navegador</strong></a> ·
+      <img src="https://img.shields.io/badge/CI-passing-0da11f?style=flat-square&labelColor=022c07" alt="CI" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎮 Pocket Masters <sub>(privado)</sub></h3>
+      <p><strong>Jogo com engine própria em JavaScript.</strong> Sem framework: batalha, efeitos, modificadores e IA em módulos ES. Progresso e catálogo em Firebase (Auth + Firestore com operações atômicas e <code>serverTimestamp</code>), fallback local em <code>localStorage</code>, PvP via PeerJS/WebRTC e testes automatizados em Node.js.</p>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
+      <img src="https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white" alt="WebRTC" />
+      <br/>
+      <sub>🔒 Repo privado — libero acesso sob pedido.</sub>
+    </td>
+  </tr>
+</table>
+
+### Outros projetos
+
+- **[🩺 Monsai](https://github.com/allanlealluz/aaci-monsai-backend)** — backend de monitoramento com IoT (Spring Boot 4 + Java 21, PostgreSQL, MQTT, JWT, OpenAPI/Swagger), feito em equipe de 4 pessoas como TCC do SENAI.
+- **[Sistema Bancário](https://github.com/allanlealluz/Sistema-bancario-Springboot)** — projeto de curso em Java e Spring Boot, feito para estudar os conceitos do framework.
+- **[C2W — Class to World](https://github.com/allanlealluz/C2W-SAMSUNG_Project)** — plataforma de educação com IA em Python e Flask, **2º lugar no Samsung Innovation Campus 2024**. Foi meu primeiro projeto de maior porte.
+- **[SafeClick](https://github.com/allanlealluz/SafeClick)** — projeto de estudo em JavaScript que integra três APIs de segurança (Google Security, VirusTotal e HaveIBeenPwned) para checar links suspeitos e vazamentos de dados.
+- **[LeveLog](https://github.com/allanlealluz/LeveLog-Projeto-Senai)** — plataforma web de jogos em HTML, CSS e JavaScript, projeto de curso.
+- **[Shadow of Condor](https://github.com/allanlealluz/Sombra_Condor_Gerador_Ficha)** — gerador de ficha de personagem.
 
 ---
 
@@ -63,77 +99,24 @@ Gosto de entender o problema antes de escrever código: APIs bem modeladas, dado
 
 **Frontend e web**
 
-<img src="https://skillicons.dev/icons?i=js,html,css,react,bootstrap,firebase&theme=dark&perline=6" alt="JavaScript, HTML, CSS, React, Bootstrap e Firebase" />
+<img src="https://skillicons.dev/icons?i=ts,js,html,css,react,vite,bootstrap,firebase&theme=dark&perline=8" alt="TypeScript, JavaScript, HTML, CSS, React, Vite, Bootstrap e Firebase" />
 
-**Ferramentas e colaboração**
+**Ferramentas e entrega**
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,jira&theme=dark&perline=5" alt="Git, GitHub, Docker, VS Code e Jira" />
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,vscode&theme=dark&perline=5" alt="Git, GitHub, GitHub Actions, Docker e VS Code" />
 
-<sub>Também: C#/.NET, PHP, Flask, APIs REST, JWT, MQTT, Swagger e Power BI · Inglês intermediário</sub>
+<sub>Também: C#/.NET, PHP, Flask, Supabase (Auth/Postgres/RLS), APIs REST, JWT, MQTT, Swagger, Vitest, Playwright e Power BI · Inglês intermediário</sub>
 
 </div>
-
----
-
-## 🚀 Projetos em destaque
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/allanlealluz/aaci-monsai-backend">🩺 Monsai</a></h3>
-      <p>Monitoramento de saúde do idoso com versões Web e Android. Backend RESTful em Node.js, Express.js e PostgreSQL, com desafios em grupo, login social e notificações push. Projeto em equipe (AACI).</p>
-      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" />
-      <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/REST-0da11f?style=flat-square&labelColor=022c07" alt="REST" />
-      <br/>
-      <img src="https://img.shields.io/github/last-commit/allanlealluz/aaci-monsai-backend?style=flat-square&labelColor=022c07&color=0da11f&label=%C3%BAltimo%20commit" alt="Último commit" />
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/allanlealluz/SafeClick">🛡️ SafeClick</a></h3>
-      <p>Segurança digital em tempo real: integra Google Security, VirusTotal e HaveIBeenPwned para analisar links suspeitos, arquivos binários, metadados de imagens e vazamentos de dados.</p>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/APIs-00599C?style=flat-square&logo=postman&logoColor=white" alt="APIs" />
-      <img src="https://img.shields.io/badge/Security-0da11f?style=flat-square&labelColor=022c07" alt="Security" />
-      <br/>
-      <img src="https://img.shields.io/github/last-commit/allanlealluz/SafeClick?style=flat-square&labelColor=022c07&color=0da11f&label=%C3%BAltimo%20commit" alt="Último commit" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/allanlealluz/C2W-SAMSUNG_Project">🤖 C2W — Class to World</a></h3>
-      <p>Plataforma de educação online em Python e Flask que usa IA para personalizar a aprendizagem e prever desempenho. <strong>2º lugar no Samsung Innovation Campus 2024</strong>.</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
-      <img src="https://img.shields.io/badge/IA-0da11f?style=flat-square&labelColor=022c07" alt="IA" />
-      <br/>
-      <img src="https://img.shields.io/github/stars/allanlealluz/C2W-SAMSUNG_Project?style=flat-square&logo=github&labelColor=022c07&color=0da11f&label=stars" alt="Stars" />
-      <img src="https://img.shields.io/github/last-commit/allanlealluz/C2W-SAMSUNG_Project?style=flat-square&labelColor=022c07&color=0da11f&label=%C3%BAltimo%20commit" alt="Último commit" />
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://allanlealluz.github.io/allan.github.io/">🌐 Portfólio</a></h3>
-      <p>Currículo online bilíngue (PT/EN) com estudos de caso dos projetos, experiência, formação, competências e contato. Feito com HTML, CSS e JavaScript puro.</p>
-      <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
-      <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-      <br/>
-      <a href="https://allanlealluz.github.io/allan.github.io/"><strong>allanlealluz.github.io/allan.github.io</strong></a>
-      <br/>
-      <img src="https://img.shields.io/github/last-commit/allanlealluz/allan.github.io?style=flat-square&labelColor=022c07&color=0da11f&label=%C3%BAltimo%20commit" alt="Último commit" />
-    </td>
-  </tr>
-</table>
-
-<sub><strong>Outros projetos:</strong> [Beman](https://github.com/allanlealluz/Beman) · [LeveLog](https://github.com/allanlealluz/LeveLog-Projeto-Senai) · [Sistema Bancário](https://github.com/allanlealluz/Sistema-bancario-Springboot) · [Shadow of Condor](https://github.com/allanlealluz/Sombra_Condor_Gerador_Ficha) · Pocket Masters (privado, em desenvolvimento)</sub>
 
 ---
 
 ## 🏆 Conquistas
 
 - 🥈 **2º lugar** — Samsung Innovation Campus 2024, entre 10 equipes
-- 🎖️ **Menção honrosa** — Olimpíada Nacional de Matemática 2020, entre 100 participantes
 - 🏅 **40º lugar** — INTER-FATECs 2026, São Paulo
-- ⚔️ **Codewars 4 kyu** — 107 katas concluídos
+- 🎖️ **Menção honrosa** — Olimpíada Nacional de Matemática 2020, entre 100 participantes
+- ⚔️ **Codewars 4 kyu** — katas resolvidos diariamente
 
 <div align="center">
   <a href="https://www.codewars.com/users/allanlealluz">
@@ -149,40 +132,6 @@ Gosto de entender o problema antes de escrever código: APIs bem modeladas, dado
 - **2024–2025** — Cisco (JavaScript Essentials 1) · Samsung Innovation Campus · AWS Fundamentals · Coursera (HTML/CSS/JS e jQuery/JSON) · SENAI (Lógica de Programação e Tecnologia da Informação)
 
 <sub>11 certificações e programas concluídos.</sub>
-
----
-
-## 📊 GitHub em números
-
-<div align="center">
-
-<!-- Cards gerados pelo workflow profile-summary-cards.yml e salvos neste próprio repositório -->
-<img src="./profile-summary-card-output/github_dark/0-profile-details.svg" width="49%" alt="Resumo do perfil" />
-<img src="./profile-summary-card-output/github_dark/3-stats.svg" width="49%" alt="Estatísticas" />
-<img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" width="49%" alt="Linguagens por repositório" />
-<img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" width="49%" alt="Linguagens com mais commits" />
-<img src="./profile-summary-card-output/github_dark/4-productive-time.svg" width="60%" alt="Horário mais produtivo" />
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com/?user=allanlealluz&locale=pt_BR&background=0d1117&ring=33FF4F&fire=0DA11F&currStreakNum=33FF4F&currStreakLabel=33FF4F&sideNums=C9D1D9&sideLabels=C9D1D9&dates=8B949E&border=0DA11F&stroke=0DA11F55&border_radius=12" alt="Sequência de contribuições" />
-
-</div>
-
----
-
-## 🐍 Contribuições em jogo
-
-<div align="center">
-
-<!-- Gerado pelo workflow snake.yml -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/allanlealluz/allanlealluz/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/allanlealluz/allanlealluz/output/github-snake.svg" />
-  <img alt="Cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/allanlealluz/allanlealluz/output/github-snake-dark.svg" />
-</picture>
-
-</div>
 
 ---
 
@@ -204,9 +153,6 @@ Gosto de entender o problema antes de escrever código: APIs bem modeladas, dado
 </a>
 <a href="https://www.codewars.com/users/allanlealluz" target="_blank">
   <img src="https://img.shields.io/badge/Codewars-B1361E?style=for-the-badge&logo=codewars&logoColor=white" alt="Codewars" />
-</a>
-<a href="https://instagram.com/allanevil" target="_blank">
-  <img src="https://img.shields.io/badge/Instagram-E1306C?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
 </a>
 
 <br/><br/>
