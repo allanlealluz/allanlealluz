@@ -34,7 +34,7 @@ Gosto de entender o problema antes de escrever código: APIs bem modeladas, esta
 - 🎯 Foco atual em **backend**, **APIs REST** e **modelagem de dados**
 - 🧪 Costumo entregar com **testes automatizados, CI e deploy** — não só código que roda na minha máquina
 - 🎓 **FATEC Zona Sul** (2024–2027) · **SENAI** (2024–2026) · **Samsung Innovation Campus** (2024)
-- 🤝 Aberto a **estágio** e **posições júnior** em São Paulo ou remoto
+- 🤝 Aberto a **estágio** e **posições júnior** em São Paulo capital (presencial/híbrido) ou 100% remoto
 
 ---
 
@@ -56,13 +56,15 @@ Gosto de entender o problema antes de escrever código: APIs bem modeladas, esta
       <img src="https://img.shields.io/badge/CI-passing-0da11f?style=flat-square&labelColor=022c07" alt="CI" />
     </td>
     <td width="50%" valign="top">
-      <h3>🎮 Pocket Masters <sub>(privado)</sub></h3>
-      <p><strong>Jogo com engine própria em JavaScript.</strong> Sem framework: batalha, efeitos, modificadores e IA em módulos ES. Progresso e catálogo em Firebase (Auth + Firestore com operações atômicas e <code>serverTimestamp</code>), fallback local em <code>localStorage</code>, PvP via PeerJS/WebRTC e testes automatizados em Node.js.</p>
+      <h3><a href="https://github.com/allanlealluz/Pocket-Masters-Stars">🎮 Pocket Masters Stars</a></h3>
+      <p><strong>RPG tático por turnos no navegador.</strong> Engine própria em JavaScript (ES Modules), sem framework e sem build: batalha, efeitos, IA e RNG injetável. Roda 100% no cliente, com progresso no Firestore (regras de segurança testadas no CI), fallback local e testes automatizados em Node.js.</p>
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
       <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
-      <img src="https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white" alt="WebRTC" />
+      <img src="https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Workers" />
+      <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
       <br/>
-      <sub>🔒 Repo privado — libero acesso sob pedido.</sub>
+      <a href="https://pocket-masters-stars.sombradocondor.workers.dev"><strong>▶ jogar no navegador</strong></a> ·
+      <a href="https://github.com/allanlealluz/Pocket-Masters-Stars">código</a>
     </td>
   </tr>
 </table>
@@ -105,7 +107,7 @@ Gosto de entender o problema antes de escrever código: APIs bem modeladas, esta
 
 <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,vscode&theme=dark&perline=5" alt="Git, GitHub, GitHub Actions, Docker e VS Code" />
 
-<sub>Também: C#/.NET, PHP, Flask, Supabase (Auth/Postgres/RLS), APIs REST, JWT, MQTT, Swagger, Vitest, Playwright e Power BI · Inglês intermediário</sub>
+<sub>Também: C#/.NET, PHP, Flask, Supabase (Auth/Postgres/RLS), APIs REST, JWT, MQTT, Swagger, Vitest, Playwright, Cloudflare e Power BI · Inglês intermediário</sub>
 
 </div>
 
@@ -128,7 +130,7 @@ Gosto de entender o problema antes de escrever código: APIs bem modeladas, esta
 
 ## 📜 Certificações
 
-- **2026** — FIAP (Engenharia de Software) · IBM (Cybersecurity Fundamentals) · Anthropic (AI Fluency) · Microsoft Learn (Introdução ao Git)
+- **2026** — FIAP (Engenharia de Software, dez) · IBM (Cybersecurity Fundamentals, dez) · Anthropic (AI Fluency, nov) · Microsoft Learn (Introdução ao Git, nov)
 - **2024–2025** — Cisco (JavaScript Essentials 1) · Samsung Innovation Campus · AWS Fundamentals · Coursera (HTML/CSS/JS e jQuery/JSON) · SENAI (Lógica de Programação e Tecnologia da Informação)
 
 <sub>11 certificações e programas concluídos.</sub>
