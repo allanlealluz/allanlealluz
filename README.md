@@ -16,7 +16,7 @@
 
 <p>
   <img src="https://img.shields.io/badge/OPEN%20TO%20WORK-Est%C3%A1gio%20%2F%20J%C3%BAnior-0da11f?style=for-the-badge&labelColor=022c07" alt="Aberto a estágio e posições júnior" />
-  <a href="https://allanlealluz.github.io/allan.github.io/">
+  <a href="https://allanlealluz.github.io/allan/">
     <img src="https://img.shields.io/badge/Portf%C3%B3lio-online-0da11f?style=for-the-badge&logo=githubpages&labelColor=022c07" alt="Portfólio" />
   </a>
 </p>
@@ -141,7 +141,7 @@ Gosto de entender o problema antes de escrever código: APIs bem modeladas, esta
 
 <div align="center">
 
-<a href="https://allanlealluz.github.io/allan.github.io/" target="_blank">
+<a href="https://allanlealluz.github.io/allan/" target="_blank">
   <img src="https://img.shields.io/badge/Portf%C3%B3lio-0da11f?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio" />
 </a>
 <a href="https://www.linkedin.com/in/allan-leal-programmer" target="_blank">
