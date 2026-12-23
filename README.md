@@ -168,16 +168,16 @@ Gosto de entender o problema antes de escrever código: APIs bem modeladas, esta
 <div align="center">
 
 <a href="https://github.com/allanlealluz?tab=repositories">
-  <img src="assets/stats.svg?v=202612231923" width="100%" alt="Estatísticas públicas do GitHub de allanlealluz: 93 repositórios públicos, 74 projetos próprios, 54 estrelas recebidas e 92 seguidores." />
+  <img src="assets/stats.svg?v=202612231926" width="100%" alt="Estatísticas públicas do GitHub de allanlealluz: 93 repositórios públicos, 74 projetos próprios, 54 estrelas recebidas e 92 seguidores." />
 </a>
 
-<img src="assets/languages.svg?v=202612231923" width="100%" alt="Linguagens mais usadas por allanlealluz, por bytes de código: JavaScript 59.7%, TypeScript 12.2%, HTML 9.2%, CSS 7.7%, Java 3.5%, Handlebars 3.0%." />
+<img src="assets/languages.svg?v=202612231926" width="100%" alt="Linguagens mais usadas por allanlealluz, por bytes de código: JavaScript 59.1%, TypeScript 11.9%, HTML 9.0%, CSS 7.5%, Handlebars 4.1%, Java 3.7%." />
 
-<img src="assets/activity.svg?v=202612231923" width="100%" alt="Atividade pública recente de allanlealluz: meerilahi/Books-Collection — marcou o repositório com estrela; michelNice/Supermercado-Trevo — marcou o repositório com estrela; clc — 1 commit; Pocket-Masters-Stars — 1 commit." />
+<img src="assets/activity.svg?v=202612231926" width="100%" alt="Atividade pública recente de allanlealluz: clc — 1 commit; Pocket-Masters-Stars — 1 commit; C2W-SAMSUNG_Project — 1 commit; allan — 1 commit; allanlealluz — 1 commit." />
 
-<img src="assets/snake.svg?v=202612231923" width="100%" alt="Gráfico de contribuições de allanlealluz com a cobrinha" />
+<img src="assets/snake.svg?v=202612231926" width="100%" alt="Gráfico de contribuições de allanlealluz com a cobrinha" />
 
-<sub>Layout atualizado automaticamente em 23/12/2026 às 19:23 (BRT) pela GitHub Action <a href="https://github.com/allanlealluz/allanlealluz/actions/workflows/readme.yml"><code>readme.yml</code></a>.</sub>
+<sub>Layout atualizado automaticamente em 23/12/2026 às 19:26 (BRT) pela GitHub Action <a href="https://github.com/allanlealluz/allanlealluz/actions/workflows/readme.yml"><code>readme.yml</code></a>.</sub>
 
 </div>
 <!-- AUTO:END -->
