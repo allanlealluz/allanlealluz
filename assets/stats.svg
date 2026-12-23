@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" width="1200" height="200" role="img" aria-labelledby="t-stats d-stats">
+  <title id="t-stats">Estatísticas do GitHub</title>
+  <desc id="d-stats">Estatísticas do GitHub de allanlealluz: 93 repositórios públicos, 74 projetos próprios, 54 estrelas recebidas, 92 seguidores</desc>
+  
+    <defs>
+      <linearGradient id="bg-stats" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#0e1728"/>
+        <stop offset="1" stop-color="#0a1120"/>
+      </linearGradient>
+      <radialGradient id="glowA-stats" cx="0.5" cy="0.5" r="0.5">
+        <stop offset="0" stop-color="#7aa7ff" stop-opacity="0.13"/>
+        <stop offset="1" stop-color="#7aa7ff" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="glowB-stats" cx="0.5" cy="0.5" r="0.5">
+        <stop offset="0" stop-color="#7ff0c4" stop-opacity="0.07"/>
+        <stop offset="1" stop-color="#7ff0c4" stop-opacity="0"/>
+      </radialGradient>
+      <clipPath id="clip-stats">
+        <rect x="0" y="0" width="1200" height="200" rx="20"/>
+      </clipPath>
+    </defs>
+  <g clip-path="url(#clip-stats)">
+    <rect x="0" y="0" width="1200" height="200" fill="url(#bg-stats)"/>
+    <circle cx="90" cy="0" r="330" fill="url(#glowA-stats)"/>
+    <circle cx="1130" cy="200" r="300" fill="url(#glowB-stats)"/>
+    <text x="40" y="45" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="15.5" font-weight="600" letter-spacing="2.2" fill="#7ff0c4">GITHUB / NÚMEROS</text>
+    <text x="1160" y="45" text-anchor="end" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13.5" letter-spacing="0.8" fill="#7286a3">ATUALIZADO EM 23/12/2026</text>
+    <line x1="40" y1="64" x2="1160" y2="64" stroke="#22324e" stroke-width="1"/>
+    
+    <text x="180" y="136" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="-1.5" fill="#e9eef7">93</text>
+    <text x="180" y="166" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13.5" letter-spacing="1.4" fill="#9aacc8">REPOSITÓRIOS PÚBLICOS</text>
+<line x1="320" y1="88" x2="320" y2="170" stroke="#1a2942" stroke-width="1"/>
+    <text x="460" y="136" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="-1.5" fill="#7aa7ff">74</text>
+    <text x="460" y="166" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13.5" letter-spacing="1.4" fill="#9aacc8">PROJETOS PRÓPRIOS</text>
+<line x1="600" y1="88" x2="600" y2="170" stroke="#1a2942" stroke-width="1"/>
+    <text x="740" y="136" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="-1.5" fill="#ffcf8a">54</text>
+    <text x="740" y="166" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13.5" letter-spacing="1.4" fill="#9aacc8">ESTRELAS RECEBIDAS</text>
+<line x1="880" y1="88" x2="880" y2="170" stroke="#1a2942" stroke-width="1"/>
+    <text x="1020" y="136" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="-1.5" fill="#7ff0c4">92</text>
+    <text x="1020" y="166" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13.5" letter-spacing="1.4" fill="#9aacc8">SEGUIDORES</text>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="198.5" rx="20" fill="none" stroke="#22324e" stroke-width="1.5"/>
+</svg>

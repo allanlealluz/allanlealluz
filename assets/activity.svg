@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330" role="img" aria-labelledby="t-activity d-activity">
+  <title id="t-activity">Atividade recente no GitHub</title>
+  <desc id="d-activity">Atividade pública recente de allanlealluz: meerilahi/Books-Collection — marcou o repositório com estrela (há 4 h); michelNice/Supermercado-Trevo — marcou o repositório com estrela (há 1 dia); clc — 1 commit (há 2 dias); Pocket-Masters-Stars — 1 commit (há 3 dias)</desc>
+  
+    <defs>
+      <linearGradient id="bg-activity" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#0e1728"/>
+        <stop offset="1" stop-color="#0a1120"/>
+      </linearGradient>
+      <radialGradient id="glowA-activity" cx="0.5" cy="0.5" r="0.5">
+        <stop offset="0" stop-color="#7aa7ff" stop-opacity="0.13"/>
+        <stop offset="1" stop-color="#7aa7ff" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="glowB-activity" cx="0.5" cy="0.5" r="0.5">
+        <stop offset="0" stop-color="#7ff0c4" stop-opacity="0.07"/>
+        <stop offset="1" stop-color="#7ff0c4" stop-opacity="0"/>
+      </radialGradient>
+      <clipPath id="clip-activity">
+        <rect x="0" y="0" width="1200" height="330" rx="20"/>
+      </clipPath>
+    </defs>
+  <g clip-path="url(#clip-activity)">
+    <rect x="0" y="0" width="1200" height="330" fill="url(#bg-activity)"/>
+    <circle cx="90" cy="0" r="330" fill="url(#glowA-activity)"/>
+    <circle cx="1130" cy="330" r="300" fill="url(#glowB-activity)"/>
+    <text x="40" y="45" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="15.5" font-weight="600" letter-spacing="2.2" fill="#7ff0c4">GITHUB / ATIVIDADE RECENTE</text>
+    <text x="1160" y="45" text-anchor="end" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13.5" letter-spacing="0.8" fill="#7286a3">ATUALIZADO EM 23/12/2026</text>
+    <line x1="40" y1="64" x2="1160" y2="64" stroke="#22324e" stroke-width="1"/>
+    
+    <circle cx="52" cy="102" r="4" fill="#b48cff"/>
+    <text x="78" y="108" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="16.5" font-weight="600" fill="#e9eef7">meerilahi/Books-Collection</text>
+    <text x="1160" y="108" text-anchor="end" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#7286a3">há 4 h</text>
+    <text x="78" y="132" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#9aacc8">marcou o repositório com estrela</text>
+    <line x1="78" y1="146" x2="1160" y2="146" stroke="#1a2942" stroke-width="1" stroke-dasharray="3 6"/>
+
+    <circle cx="52" cy="160" r="4" fill="#b48cff"/>
+    <text x="78" y="166" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="16.5" font-weight="600" fill="#e9eef7">michelNice/Supermercado-Trevo</text>
+    <text x="1160" y="166" text-anchor="end" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#7286a3">há 1 dia</text>
+    <text x="78" y="190" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#9aacc8">marcou o repositório com estrela</text>
+    <line x1="78" y1="204" x2="1160" y2="204" stroke="#1a2942" stroke-width="1" stroke-dasharray="3 6"/>
+
+    <circle cx="52" cy="218" r="4" fill="#7aa7ff"/>
+    <text x="78" y="224" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="16.5" font-weight="600" fill="#e9eef7">clc</text>
+    <text x="1160" y="224" text-anchor="end" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#7286a3">há 2 dias</text>
+    <text x="78" y="248" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#9aacc8">1 commit</text>
+    <line x1="78" y1="262" x2="1160" y2="262" stroke="#1a2942" stroke-width="1" stroke-dasharray="3 6"/>
+
+    <circle cx="52" cy="276" r="4" fill="#7aa7ff"/>
+    <text x="78" y="282" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="16.5" font-weight="600" fill="#e9eef7">Pocket-Masters-Stars</text>
+    <text x="1160" y="282" text-anchor="end" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#7286a3">há 3 dias</text>
+    <text x="78" y="306" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#9aacc8">1 commit</text>
+    
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="328.5" rx="20" fill="none" stroke="#22324e" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="banner-title banner-desc">
+  <title id="banner-title">Allan Leal da Luz — Desenvolvedor de Software Júnior</title>
+  <desc id="banner-desc">Cartão escuro com o nome Allan Leal da Luz, cargo Desenvolvedor de Software Júnior em Backend e Dados, status disponível para estágio e posições júnior, e uma janela de terminal com o perfil profissional.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1729"/>
+      <stop offset="0.55" stop-color="#0a1120"/>
+      <stop offset="1" stop-color="#070c15"/>
+    </linearGradient>
+    <linearGradient id="term" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f1a2e"/>
+      <stop offset="1" stop-color="#0a1120"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7aa7ff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#7aa7ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7ff0c4" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#7ff0c4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#7aa7ff" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    <clipPath id="card">
+      <rect x="0" y="0" width="1200" height="320" rx="24"/>
+    </clipPath>
+    <style>
+      .pulse{animation:pulse 2.4s ease-in-out infinite}
+      .cursor{animation:blink 1.05s steps(1) infinite}
+      .floaty{animation:floaty 6s ease-in-out infinite}
+      .tw1{animation:twinkle 3.2s ease-in-out infinite}
+      .tw2{animation:twinkle 4.1s ease-in-out .8s infinite}
+      .tw3{animation:twinkle 3.7s ease-in-out 1.5s infinite}
+      @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+      @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+      @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+      @keyframes twinkle{0%,100%{opacity:.15}50%{opacity:.7}}
+      @media (prefers-reduced-motion: reduce){.pulse,.cursor,.floaty,.tw1,.tw2,.tw3{animation:none}}
+    </style>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect x="0" y="0" width="1200" height="320" fill="url(#bg)"/>
+    <rect x="0" y="0" width="1200" height="320" fill="url(#grid)"/>
+    <circle cx="150" cy="10" r="380" fill="url(#glowA)"/>
+    <circle cx="1080" cy="330" r="340" fill="url(#glowB)"/>
+    <circle cx="950" cy="160" r="300" fill="none" stroke="#7aa7ff" stroke-opacity="0.06" stroke-width="1"/>
+    <circle cx="950" cy="160" r="215" fill="none" stroke="#7ff0c4" stroke-opacity="0.05" stroke-width="1"/>
+
+    <circle class="tw1" cx="640" cy="66" r="2" fill="#7aa7ff"/>
+    <circle class="tw2" cx="704" cy="118" r="1.6" fill="#7ff0c4"/>
+    <circle class="tw3" cx="588" cy="248" r="1.7" fill="#7aa7ff"/>
+    <circle class="tw2" cx="1160" cy="32" r="1.6" fill="#ffcf8a"/>
+    <circle class="tw1" cx="742" cy="292" r="1.5" fill="#7ff0c4"/>
+
+    <!-- Texto principal -->
+    <rect x="64" y="44" width="340" height="34" rx="17" fill="#7ff0c4" fill-opacity="0.07" stroke="#7ff0c4" stroke-opacity="0.34"/>
+    <circle class="pulse" cx="84" cy="61" r="4" fill="#7ff0c4"/>
+    <text x="98" y="66.5" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="13.5" font-weight="600" letter-spacing="1.2" fill="#7ff0c4">DISPONÍVEL PARA ESTÁGIO · JÚNIOR</text>
+
+    <text x="64" y="164" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="74" font-weight="800" letter-spacing="-2.6" fill="#e9eef7">Allan <tspan fill="#7aa7ff">Leal</tspan><tspan font-size="33" font-weight="500" letter-spacing="-0.4" fill="#8ea2c0">  da Luz</tspan></text>
+
+    <text x="64" y="211" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="23" font-weight="500" letter-spacing="-0.2" fill="#9aacc8">Desenvolvedor de Software Júnior · <tspan fill="#7ff0c4" font-weight="600">Backend &amp; Dados</tspan></text>
+
+    <text x="64" y="252" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="14.5" fill="#7286a3" letter-spacing="0.2">São Paulo, BR  ·  remoto  ·  requisito vira API rodando em produção</text>
+
+    <text x="64" y="292" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="13" fill="#566b8a" letter-spacing="0.4">github.com/allanlealluz   ·   allanlealluz.github.io/allan</text>
+
+    <!-- Janela de terminal -->
+    <g class="floaty">
+      <rect x="752" y="48" width="398" height="238" rx="18" fill="#050a12" fill-opacity="0.55"/>
+      <rect x="760" y="42" width="390" height="238" rx="16" fill="url(#term)" stroke="#22324e" stroke-width="1.2"/>
+      <path d="M 776 42 H 1134 A 16 16 0 0 1 1150 58 V 78 H 760 V 58 A 16 16 0 0 1 776 42 Z" fill="#0e1728"/>
+      <line x1="760" y1="78" x2="1150" y2="78" stroke="#22324e" stroke-width="1"/>
+      <circle cx="782" cy="60" r="4.4" fill="#ff8a9b"/>
+      <circle cx="800" cy="60" r="4.4" fill="#ffcf8a"/>
+      <circle cx="818" cy="60" r="4.4" fill="#7ff0c4"/>
+      <text x="1134" y="64.5" text-anchor="end" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="12.5" fill="#7286a3" letter-spacing="0.4">profile.json</text>
+
+      <g font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="14" xml:space="preserve">
+        <text x="780" y="105" fill="#6f84a6">{</text>
+        <text x="780" y="126.5" fill="#9fb1cc">  <tspan fill="#7aa7ff">"role"</tspan>: <tspan fill="#7ff0c4">"Software Developer"</tspan>,</text>
+        <text x="780" y="148" fill="#9fb1cc">  <tspan fill="#7aa7ff">"focus"</tspan>: [<tspan fill="#7ff0c4">"backend"</tspan>, <tspan fill="#7ff0c4">"data"</tspan>],</text>
+        <text x="780" y="169.5" fill="#9fb1cc">  <tspan fill="#7aa7ff">"studying"</tspan>: <tspan fill="#7ff0c4">"FATEC · DSM"</tspan>,</text>
+        <text x="780" y="191" fill="#9fb1cc">  <tspan fill="#7aa7ff">"stack"</tspan>: [<tspan fill="#7ff0c4">"Java"</tspan>, <tspan fill="#7ff0c4">"Spring"</tspan>, <tspan fill="#7ff0c4">"Python"</tspan>],</text>
+        <text x="780" y="212.5" fill="#9fb1cc">  <tspan fill="#7aa7ff">"location"</tspan>: <tspan fill="#7ff0c4">"São Paulo, BR"</tspan>,</text>
+        <text x="780" y="234" fill="#9fb1cc">  <tspan fill="#7aa7ff">"status"</tspan>: <tspan fill="#7ff0c4">"open_to_work"</tspan><tspan class="cursor" fill="#e9eef7">▋</tspan></text>
+        <text x="780" y="255.5" fill="#6f84a6">}</text>
+      </g>
+    </g>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="24" fill="none" stroke="#22324e" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 336" width="440" height="336" role="img" aria-labelledby="pc-title pc-desc">
+  <title id="pc-title">Cartão de perfil em formato de terminal</title>
+  <desc id="pc-desc">Janela de terminal com o arquivo profile.json contendo nome, cargo, foco, formação, stack, localização, inglês e status de Allan Leal.</desc>
+  <defs>
+    <linearGradient id="pcBG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f1a2e"/>
+      <stop offset="1" stop-color="#0b1220"/>
+    </linearGradient>
+    <radialGradient id="pcGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7aa7ff" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#7aa7ff" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="pcClip">
+      <rect x="0" y="0" width="440" height="336" rx="16"/>
+    </clipPath>
+    <style>
+      .pccursor{animation:pcBlink 1.05s steps(1) infinite}
+      @keyframes pcBlink{0%,49%{opacity:1}50%,100%{opacity:0}}
+      @media (prefers-reduced-motion: reduce){.pccursor{animation:none}}
+    </style>
+  </defs>
+  <g clip-path="url(#pcClip)">
+    <rect x="0" y="0" width="440" height="336" fill="url(#pcBG)"/>
+    <circle cx="390" cy="30" r="180" fill="url(#pcGlow)"/>
+    <path d="M 14 0 H 426 A 16 16 0 0 1 442 16 V 38 H 0 V 16 A 16 16 0 0 1 14 0 Z" fill="#0e1728"/>
+    <line x1="0" y1="38" x2="440" y2="38" stroke="#22324e" stroke-width="1"/>
+    <circle cx="24" cy="19" r="4.4" fill="#ff8a9b"/>
+    <circle cx="42" cy="19" r="4.4" fill="#ffcf8a"/>
+    <circle cx="60" cy="19" r="4.4" fill="#7ff0c4"/>
+    <text x="422" y="23.5" text-anchor="end" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="12.5" fill="#7286a3" letter-spacing="0.4">profile.json</text>
+
+    <g font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="13.5" xml:space="preserve">
+      <text x="24" y="68" fill="#6f84a6">{</text>
+      <text x="24" y="92" fill="#a9b9d3">  <tspan fill="#7aa7ff">"name"</tspan>: <tspan fill="#7ff0c4">"Allan Leal da Luz"</tspan>,</text>
+      <text x="24" y="116" fill="#a9b9d3">  <tspan fill="#7aa7ff">"role"</tspan>: <tspan fill="#7ff0c4">"Software Developer"</tspan>,</text>
+      <text x="24" y="140" fill="#a9b9d3">  <tspan fill="#7aa7ff">"focus"</tspan>: [<tspan fill="#7ff0c4">"backend"</tspan>, <tspan fill="#7ff0c4">"data"</tspan>],</text>
+      <text x="24" y="164" fill="#a9b9d3">  <tspan fill="#7aa7ff">"studying"</tspan>: <tspan fill="#7ff0c4">"FATEC · DSM"</tspan>,</text>
+      <text x="24" y="188" fill="#a9b9d3">  <tspan fill="#7aa7ff">"stack"</tspan>: [<tspan fill="#7ff0c4">"Java"</tspan>, <tspan fill="#7ff0c4">"Spring"</tspan>, <tspan fill="#7ff0c4">"Python"</tspan>],</text>
+      <text x="24" y="212" fill="#a9b9d3">  <tspan fill="#7aa7ff">"location"</tspan>: <tspan fill="#7ff0c4">"São Paulo, BR"</tspan>,</text>
+      <text x="24" y="236" fill="#a9b9d3">  <tspan fill="#7aa7ff">"english"</tspan>: <tspan fill="#7ff0c4">"intermediate"</tspan>,</text>
+      <text x="24" y="260" fill="#a9b9d3">  <tspan fill="#7aa7ff">"status"</tspan>: <tspan fill="#7ff0c4">"open_to_work"</tspan><tspan class="pccursor" fill="#e9eef7">▋</tspan></text>
+      <text x="24" y="284" fill="#6f84a6">}</text>
+    </g>
+  </g>
+  <rect x="0.75" y="0.75" width="438.5" height="334.5" rx="16" fill="none" stroke="#22324e" stroke-width="1.5"/>
+</svg>

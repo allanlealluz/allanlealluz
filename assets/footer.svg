@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 128" width="1200" height="128" role="img" aria-labelledby="footer-title footer-desc">
+  <title id="footer-title">Rodapé — Allan Leal da Luz</title>
+  <desc id="footer-desc">Faixa escura com a citação Talk is cheap. Show me the code., de Linus Torvalds, e o endereço do portfólio.</desc>
+  <defs>
+    <linearGradient id="ftBG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0e1728"/>
+      <stop offset="1" stop-color="#080e1a"/>
+    </linearGradient>
+    <linearGradient id="ftLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7aa7ff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#7aa7ff" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#7ff0c4" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ftGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7ff0c4" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#7ff0c4" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="ftClip">
+      <rect x="0" y="0" width="1200" height="128" rx="20"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#ftClip)">
+    <rect x="0" y="0" width="1200" height="128" fill="url(#ftBG)"/>
+    <circle cx="600" cy="128" r="340" fill="url(#ftGlow)"/>
+    <line x1="1" y1="1" x2="1199" y2="1" stroke="url(#ftLine)" stroke-width="1.5"/>
+    <text x="600" y="50" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="23" fill="#c6d4ea">“Talk is cheap. Show me the code.”</text>
+    <text x="600" y="75" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="13" fill="#7286a3" letter-spacing="1.4">— LINUS TORVALDS</text>
+    <line x1="520" y1="94" x2="680" y2="94" stroke="#22324e" stroke-width="1"/>
+    <text x="600" y="115" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="13" fill="#7aa7ff" letter-spacing="0.8">allanlealluz.github.io/allan</text>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="126.5" rx="20" fill="none" stroke="#22324e" stroke-width="1.5"/>
+</svg>

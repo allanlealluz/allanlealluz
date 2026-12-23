@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 448" width="1200" height="448" role="img" aria-labelledby="stack-title stack-desc">
+  <title id="stack-title">Stack e ferramentas de Allan Leal</title>
+  <desc id="stack-desc">Tecnologias agrupadas em backend e dados, frontend e web, ferramentas e entrega, além de fundamentos e idiomas.</desc>
+  <defs>
+    <linearGradient id="bg-stack" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0e1728"/>
+      <stop offset="1" stop-color="#0a1120"/>
+    </linearGradient>
+    <radialGradient id="glowA-stack" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7aa7ff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#7aa7ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB-stack" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7ff0c4" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#7ff0c4" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip-stack"><rect x="0" y="0" width="1200" height="448" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip-stack)">
+    <rect x="0" y="0" width="1200" height="448" fill="url(#bg-stack)"/>
+    <circle cx="90" cy="0" r="330" fill="url(#glowA-stack)"/>
+    <circle cx="1130" cy="448" r="300" fill="url(#glowB-stack)"/>
+    <text x="40" y="45" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="15.5" font-weight="600" letter-spacing="2.2" fill="#7ff0c4">STACK / FERRAMENTAS</text>
+    <text x="1160" y="45" text-anchor="end" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13.5" letter-spacing="0.8" fill="#7286a3">O QUE EU USO PARA CONSTRUIR E ENTREGAR</text>
+    <line x1="40" y1="64" x2="1160" y2="64" stroke="#22324e" stroke-width="1"/>
+    <text x="40" y="100" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="600" letter-spacing="1.8" fill="#7aa7ff">01 / BACKEND &amp; DADOS</text>
+    <rect x="40" y="112" width="63" height="32" rx="16" fill="#7aa7ff" fill-opacity="0.07" stroke="#22324e" stroke-width="1"/>
+    <text x="54" y="133" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#c9d8f0">Java</text>
+    <rect x="111" y="112" width="123" height="32" rx="16" fill="#7aa7ff" fill-opacity="0.07" stroke="#22324e" stroke-width="1"/>
+    <text x="125" y="133" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#c9d8f0">Spring Boot</text>
+    <rect x="242" y="112" width="80" height="32" rx="16" fill="#7aa7ff" fill-opacity="0.07" stroke="#22324e" stroke-width="1"/>
+    <text x="256" y="133" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#c9d8f0">Python</text>
+    <rect x="330" y="112" width="71" height="32" rx="16" fill="#7aa7ff" fill-opacity="0.07" stroke="#22324e" stroke-width="1"/>
+    <text x="344" y="133" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#c9d8f0">Flask</text>
+    <rect x="409" y="112" width="89" height="32" rx="16" fill="#7aa7ff" fill-opacity="0.07" stroke="#22324e" stroke-width="1"/>
+    <text x="423" y="133" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#c9d8f0">Node.js</text>
+    <rect x="506" y="112" width="114" height="32" rx="16" fill="#7aa7ff" fill-opacity="0.07" stroke="#22324e" stroke-width="1"/>
+    <text x="520" y="133" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#c9d8f0">Express.js</text>
+    <rect x="628" y="112" width="106" height="32" rx="16" fill="#7aa7ff" fill-opacity="0.07" stroke="#22324e" stroke-width="1"/>
+    <text x="642" y="133" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#c9d8f0">C# / .NET</text>
+    <rect x="742" y="112" width="54" height="32" rx="16" fill="#7aa7ff" fill-opacity="0.07" stroke="#22324e" stroke-width="1"/>
+    <text x="756" y="133" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#c9d8f0">PHP</text>
+    <rect x="804" y="112" width="106" height="32" rx="16" fill="#7aa7ff" fill-opacity="0.07" stroke="#22324e" stroke-width="1"/>
+    <text x="818" y="133" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#c9d8f0">REST APIs</text>
+    <rect x="918" y="112" width="54" height="32" rx="16" fill="#7aa7ff" fill-opacity="0.07" stroke="#22324e" stroke-width="1"/>
+    <text x="932" y="133" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#c9d8f0">JWT</text>
+    <rect x="980" y="112" width="63" height="32" rx="16" fill="#7aa7ff" fill-opacity="0.07" stroke="#22324e" stroke-width="1"/>
+    <text x="994" y="133" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#c9d8f0">MQTT</text>
+    <rect x="1051" y="112" width="89" height="32" rx="16" fill="#7aa7ff" fill-opacity="0.07" stroke="#22324e" stroke-width="1"/>
+    <text x="1065" y="133" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#c9d8f0">Swagger</text>
+    <rect x="40" y="154" width="114" height="32" rx="16" fill="#7aa7ff" fill-opacity="0.07" stroke="#22324e" stroke-width="1"/>
+    <text x="54" y="175" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#c9d8f0">PostgreSQL</text>
+    <rect x="162" y="154" width="71" height="32" rx="16" fill="#7aa7ff" fill-opacity="0.07" stroke="#22324e" stroke-width="1"/>
+    <text x="176" y="175" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#c9d8f0">MySQL</text>
+    <rect x="241" y="154" width="71" height="32" rx="16" fill="#7aa7ff" fill-opacity="0.07" stroke="#22324e" stroke-width="1"/>
+    <text x="255" y="175" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#c9d8f0">Redis</text>
+    <rect x="320" y="154" width="54" height="32" rx="16" fill="#7aa7ff" fill-opacity="0.07" stroke="#22324e" stroke-width="1"/>
+    <text x="334" y="175" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#c9d8f0">SQL</text>
+    <rect x="382" y="154" width="97" height="32" rx="16" fill="#7aa7ff" fill-opacity="0.07" stroke="#22324e" stroke-width="1"/>
+    <text x="396" y="175" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#c9d8f0">Firebase</text>
+    <rect x="487" y="154" width="97" height="32" rx="16" fill="#7aa7ff" fill-opacity="0.07" stroke="#22324e" stroke-width="1"/>
+    <text x="501" y="175" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#c9d8f0">Supabase</text>
+    <text x="40" y="238" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="600" letter-spacing="1.8" fill="#7ff0c4">02 / FRONTEND &amp; WEB</text>
+    <rect x="40" y="250" width="114" height="32" rx="16" fill="#7ff0c4" fill-opacity="0.07" stroke="#22324e" stroke-width="1"/>
+    <text x="54" y="271" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#c9d8f0">TypeScript</text>
+    <rect x="162" y="250" width="114" height="32" rx="16" fill="#7ff0c4" fill-opacity="0.07" stroke="#22324e" stroke-width="1"/>
+    <text x="176" y="271" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#c9d8f0">JavaScript</text>
+    <rect x="284" y="250" width="63" height="32" rx="16" fill="#7ff0c4" fill-opacity="0.07" stroke="#22324e" stroke-width="1"/>
+    <text x="298" y="271" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#c9d8f0">HTML</text>
+    <rect x="355" y="250" width="54" height="32" rx="16" fill="#7ff0c4" fill-opacity="0.07" stroke="#22324e" stroke-width="1"/>
+    <text x="369" y="271" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#c9d8f0">CSS</text>
+    <rect x="417" y="250" width="71" height="32" rx="16" fill="#7ff0c4" fill-opacity="0.07" stroke="#22324e" stroke-width="1"/>
+    <text x="431" y="271" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#c9d8f0">React</text>
+    <rect x="496" y="250" width="63" height="32" rx="16" fill="#7ff0c4" fill-opacity="0.07" stroke="#22324e" stroke-width="1"/>
+    <text x="510" y="271" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#c9d8f0">Vite</text>
+    <rect x="567" y="250" width="106" height="32" rx="16" fill="#7ff0c4" fill-opacity="0.07" stroke="#22324e" stroke-width="1"/>
+    <text x="581" y="271" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#c9d8f0">Bootstrap</text>
+    <text x="40" y="334" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="600" letter-spacing="1.8" fill="#ffcf8a">03 / FERRAMENTAS &amp; ENTREGA</text>
+    <rect x="40" y="346" width="54" height="32" rx="16" fill="#ffcf8a" fill-opacity="0.07" stroke="#22324e" stroke-width="1"/>
+    <text x="54" y="367" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#c9d8f0">Git</text>
+    <rect x="102" y="346" width="80" height="32" rx="16" fill="#ffcf8a" fill-opacity="0.07" stroke="#22324e" stroke-width="1"/>
+    <text x="116" y="367" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#c9d8f0">GitHub</text>
+    <rect x="190" y="346" width="149" height="32" rx="16" fill="#ffcf8a" fill-opacity="0.07" stroke="#22324e" stroke-width="1"/>
+    <text x="204" y="367" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#c9d8f0">GitHub Actions</text>
+    <rect x="347" y="346" width="80" height="32" rx="16" fill="#ffcf8a" fill-opacity="0.07" stroke="#22324e" stroke-width="1"/>
+    <text x="361" y="367" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#c9d8f0">Docker</text>
+    <rect x="435" y="346" width="80" height="32" rx="16" fill="#ffcf8a" fill-opacity="0.07" stroke="#22324e" stroke-width="1"/>
+    <text x="449" y="367" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#c9d8f0">Render</text>
+    <rect x="523" y="346" width="114" height="32" rx="16" fill="#ffcf8a" fill-opacity="0.07" stroke="#22324e" stroke-width="1"/>
+    <text x="537" y="367" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#c9d8f0">Cloudflare</text>
+    <rect x="645" y="346" width="80" height="32" rx="16" fill="#ffcf8a" fill-opacity="0.07" stroke="#22324e" stroke-width="1"/>
+    <text x="659" y="367" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#c9d8f0">Vitest</text>
+    <rect x="733" y="346" width="114" height="32" rx="16" fill="#ffcf8a" fill-opacity="0.07" stroke="#22324e" stroke-width="1"/>
+    <text x="747" y="367" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#c9d8f0">Playwright</text>
+    <rect x="855" y="346" width="166" height="32" rx="16" fill="#ffcf8a" fill-opacity="0.07" stroke="#22324e" stroke-width="1"/>
+    <text x="869" y="367" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#c9d8f0">AWS Fundamentals</text>
+    <line x1="40" y1="400" x2="1160" y2="400" stroke="#1a2942" stroke-width="1"/>
+    <text x="40" y="426" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13.5" fill="#7286a3">Fundamentos: lógica de programação · engenharia de requisitos · segurança da informação · Power BI · inglês intermediário</text>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="446.5" rx="20" fill="none" stroke="#22324e" stroke-width="1.5"/>
+</svg>
