@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" width="1200" height="200" role="img" aria-labelledby="t-stats d-stats">
   <title id="t-stats">Estatísticas do GitHub</title>
-  <desc id="d-stats">Estatísticas do GitHub de allanlealluz: 93 repositórios públicos, 74 projetos próprios, 54 estrelas recebidas, 93 seguidores</desc>
+  <desc id="d-stats">Estatísticas do GitHub de allanlealluz: 93 repositórios públicos, 74 projetos próprios, 54 estrelas recebidas, 94 seguidores</desc>
   
     <defs>
       <linearGradient id="bg-stats" x1="0" y1="0" x2="1" y2="1">
@@ -36,7 +36,7 @@
     <text x="740" y="136" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="-1.5" fill="#ffcf8a">54</text>
     <text x="740" y="166" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13.5" letter-spacing="1.4" fill="#9aacc8">ESTRELAS RECEBIDAS</text>
 <line x1="880" y1="88" x2="880" y2="170" stroke="#1a2942" stroke-width="1"/>
-    <text x="1020" y="136" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="-1.5" fill="#7ff0c4">93</text>
+    <text x="1020" y="136" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="-1.5" fill="#7ff0c4">94</text>
     <text x="1020" y="166" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13.5" letter-spacing="1.4" fill="#9aacc8">SEGUIDORES</text>
   </g>
   <rect x="0.75" y="0.75" width="1198.5" height="198.5" rx="20" fill="none" stroke="#22324e" stroke-width="1.5"/>

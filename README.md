@@ -168,16 +168,16 @@ Gosto de entender o problema antes de escrever código: APIs bem modeladas, esta
 <div align="center">
 
 <a href="https://github.com/allanlealluz?tab=repositories">
-  <img src="assets/stats.svg?v=202612241303" width="100%" alt="Estatísticas públicas do GitHub de allanlealluz: 93 repositórios públicos, 74 projetos próprios, 54 estrelas recebidas e 93 seguidores." />
+  <img src="assets/stats.svg?v=202612242200" width="100%" alt="Estatísticas públicas do GitHub de allanlealluz: 93 repositórios públicos, 74 projetos próprios, 54 estrelas recebidas e 94 seguidores." />
 </a>
 
-<img src="assets/languages.svg?v=202612241303" width="100%" alt="Linguagens mais usadas por allanlealluz, por bytes de código: JavaScript 58.9%, TypeScript 11.8%, HTML 9.1%, CSS 7.9%, Handlebars 4.0%, Java 3.6%." />
+<img src="assets/languages.svg?v=202612242200" width="100%" alt="Linguagens mais usadas por allanlealluz, por bytes de código: JavaScript 58.9%, TypeScript 11.8%, HTML 9.1%, CSS 7.9%, Handlebars 4.0%, Java 3.6%." />
 
-<img src="assets/activity.svg?v=202612241303" width="100%" alt="Atividade pública recente de allanlealluz: clc — 1 commit; Pocket-Masters-Stars — 1 commit; C2W-SAMSUNG_Project — 1 commit; allan — 1 commit; allanlealluz — 1 commit." />
+<img src="assets/activity.svg?v=202612242200" width="100%" alt="Atividade pública recente de allanlealluz: clc — 1 commit; Pocket-Masters-Stars — 1 commit; C2W-SAMSUNG_Project — 1 commit; allan — 1 commit; allanlealluz — 1 commit." />
 
-<img src="assets/snake.svg?v=202612241303" width="100%" alt="Gráfico de contribuições de allanlealluz com a cobrinha" />
+<img src="assets/snake.svg?v=202612242200" width="100%" alt="Gráfico de contribuições de allanlealluz com a cobrinha" />
 
-<sub>Layout atualizado automaticamente em 24/12/2026 às 13:03 (BRT) pela GitHub Action <a href="https://github.com/allanlealluz/allanlealluz/actions/workflows/readme.yml"><code>readme.yml</code></a>.</sub>
+<sub>Layout atualizado automaticamente em 24/12/2026 às 22:00 (BRT) pela GitHub Action <a href="https://github.com/allanlealluz/allanlealluz/actions/workflows/readme.yml"><code>readme.yml</code></a>.</sub>
 
 </div>
 <!-- AUTO:END -->
