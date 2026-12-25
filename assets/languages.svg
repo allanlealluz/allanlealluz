@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 402" width="1200" height="402" role="img" aria-labelledby="t-langs d-langs">
   <title id="t-langs">Linguagens mais usadas</title>
-  <desc id="d-langs">Linguagens mais usadas nos repositórios públicos de allanlealluz: JavaScript 58.9%, TypeScript 11.8%, HTML 9.1%, CSS 7.9%, Handlebars 4.0%, Java 3.6%</desc>
+  <desc id="d-langs">Linguagens mais usadas nos repositórios públicos de allanlealluz: JavaScript 59.2%, TypeScript 11.8%, HTML 9.0%, CSS 7.8%, Handlebars 4.0%, Java 3.6%</desc>
   
     <defs>
       <linearGradient id="bg-langs" x1="0" y1="0" x2="1" y2="1">
@@ -31,26 +31,26 @@
     <text x="78" y="104" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#e9eef7">JavaScript</text>
     <text x="1160" y="104" text-anchor="end" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="15" fill="#9aacc8">59%</text>
     <rect x="78" y="116" width="1082" height="8" rx="4" fill="#0b1322"/>
-    <rect x="78" y="116" width="637" height="8" rx="4" fill="#7aa7ff"/>
+    <rect x="78" y="116" width="640" height="8" rx="4" fill="#7aa7ff"/>
     <line x1="78" y1="134" x2="1160" y2="134" stroke="#1a2942" stroke-width="1" stroke-dasharray="3 6"/>
 
     <text x="40" y="154" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13.5" fill="#566b8a">02</text>
     <text x="78" y="154" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#e9eef7">TypeScript</text>
     <text x="1160" y="154" text-anchor="end" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="15" fill="#9aacc8">12%</text>
     <rect x="78" y="166" width="1082" height="8" rx="4" fill="#0b1322"/>
-    <rect x="78" y="166" width="128" height="8" rx="4" fill="#7ff0c4"/>
+    <rect x="78" y="166" width="127" height="8" rx="4" fill="#7ff0c4"/>
     <line x1="78" y1="184" x2="1160" y2="184" stroke="#1a2942" stroke-width="1" stroke-dasharray="3 6"/>
 
     <text x="40" y="204" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13.5" fill="#566b8a">03</text>
     <text x="78" y="204" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#e9eef7">HTML</text>
-    <text x="1160" y="204" text-anchor="end" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="15" fill="#9aacc8">9.1%</text>
+    <text x="1160" y="204" text-anchor="end" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="15" fill="#9aacc8">9.0%</text>
     <rect x="78" y="216" width="1082" height="8" rx="4" fill="#0b1322"/>
-    <rect x="78" y="216" width="98" height="8" rx="4" fill="#ffcf8a"/>
+    <rect x="78" y="216" width="97" height="8" rx="4" fill="#ffcf8a"/>
     <line x1="78" y1="234" x2="1160" y2="234" stroke="#1a2942" stroke-width="1" stroke-dasharray="3 6"/>
 
     <text x="40" y="254" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13.5" fill="#566b8a">04</text>
     <text x="78" y="254" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#e9eef7">CSS</text>
-    <text x="1160" y="254" text-anchor="end" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="15" fill="#9aacc8">7.9%</text>
+    <text x="1160" y="254" text-anchor="end" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="15" fill="#9aacc8">7.8%</text>
     <rect x="78" y="266" width="1082" height="8" rx="4" fill="#0b1322"/>
     <rect x="78" y="266" width="85" height="8" rx="4" fill="#b48cff"/>
     <line x1="78" y1="284" x2="1160" y2="284" stroke="#1a2942" stroke-width="1" stroke-dasharray="3 6"/>
@@ -59,7 +59,7 @@
     <text x="78" y="304" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#e9eef7">Handlebars</text>
     <text x="1160" y="304" text-anchor="end" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="15" fill="#9aacc8">4.0%</text>
     <rect x="78" y="316" width="1082" height="8" rx="4" fill="#0b1322"/>
-    <rect x="78" y="316" width="44" height="8" rx="4" fill="#6fd3ff"/>
+    <rect x="78" y="316" width="43" height="8" rx="4" fill="#6fd3ff"/>
     <line x1="78" y1="334" x2="1160" y2="334" stroke="#1a2942" stroke-width="1" stroke-dasharray="3 6"/>
 
     <text x="40" y="354" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13.5" fill="#566b8a">06</text>

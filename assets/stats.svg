@@ -24,7 +24,7 @@
     <circle cx="90" cy="0" r="330" fill="url(#glowA-stats)"/>
     <circle cx="1130" cy="200" r="300" fill="url(#glowB-stats)"/>
     <text x="40" y="45" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="15.5" font-weight="600" letter-spacing="2.2" fill="#7ff0c4">GITHUB / NÚMEROS</text>
-    <text x="1160" y="45" text-anchor="end" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13.5" letter-spacing="0.8" fill="#7286a3">ATUALIZADO EM 24/12/2026</text>
+    <text x="1160" y="45" text-anchor="end" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13.5" letter-spacing="0.8" fill="#7286a3">ATUALIZADO EM 25/12/2026</text>
     <line x1="40" y1="64" x2="1160" y2="64" stroke="#22324e" stroke-width="1"/>
     
     <text x="180" y="136" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="-1.5" fill="#e9eef7">93</text>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 388" width="1200" height="388" role="img" aria-labelledby="t-activity d-activity">
   <title id="t-activity">Atividade recente no GitHub</title>
-  <desc id="d-activity">Atividade pública recente de allanlealluz: clc — 1 commit (há 4 dias); Pocket-Masters-Stars — 1 commit (há 4 dias); C2W-SAMSUNG_Project — 1 commit (há 6 dias); allan — 1 commit (há 6 dias); allanlealluz — 1 commit (há 11 dias)</desc>
+  <desc id="d-activity">Atividade pública recente de allanlealluz: clc — 1 commit (há 4 dias); Pocket-Masters-Stars — 1 commit (há 4 dias); C2W-SAMSUNG_Project — 1 commit (há 6 dias); allan — 1 commit (há 6 dias); allanlealluz — 1 commit (há 12 dias)</desc>
   
     <defs>
       <linearGradient id="bg-activity" x1="0" y1="0" x2="1" y2="1">
@@ -24,7 +24,7 @@
     <circle cx="90" cy="0" r="330" fill="url(#glowA-activity)"/>
     <circle cx="1130" cy="388" r="300" fill="url(#glowB-activity)"/>
     <text x="40" y="45" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="15.5" font-weight="600" letter-spacing="2.2" fill="#7ff0c4">GITHUB / ATIVIDADE RECENTE</text>
-    <text x="1160" y="45" text-anchor="end" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13.5" letter-spacing="0.8" fill="#7286a3">ATUALIZADO EM 24/12/2026</text>
+    <text x="1160" y="45" text-anchor="end" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13.5" letter-spacing="0.8" fill="#7286a3">ATUALIZADO EM 25/12/2026</text>
     <line x1="40" y1="64" x2="1160" y2="64" stroke="#22324e" stroke-width="1"/>
     
     <circle cx="52" cy="102" r="4" fill="#7aa7ff"/>
@@ -53,7 +53,7 @@
 
     <circle cx="52" cy="334" r="4" fill="#7aa7ff"/>
     <text x="78" y="340" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="16.5" font-weight="600" fill="#e9eef7">allanlealluz</text>
-    <text x="1160" y="340" text-anchor="end" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#7286a3">há 11 dias</text>
+    <text x="1160" y="340" text-anchor="end" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#7286a3">há 12 dias</text>
     <text x="78" y="364" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#9aacc8">1 commit</text>
     
   </g>
