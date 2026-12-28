@@ -168,16 +168,16 @@ Gosto de entender o problema antes de escrever código: APIs bem modeladas, esta
 <div align="center">
 
 <a href="https://github.com/allanlealluz?tab=repositories">
-  <img src="assets/stats.svg?v=202612272130" width="100%" alt="Estatísticas públicas do GitHub de allanlealluz: 90 repositórios públicos, 73 projetos próprios, 52 estrelas recebidas e 96 seguidores." />
+  <img src="assets/stats.svg?v=202612281640" width="100%" alt="Estatísticas públicas do GitHub de allanlealluz: 90 repositórios públicos, 73 projetos próprios, 52 estrelas recebidas e 96 seguidores." />
 </a>
 
-<img src="assets/languages.svg?v=202612272130" width="100%" alt="Linguagens mais usadas por allanlealluz, por bytes de código: JavaScript 59.4%, TypeScript 11.7%, HTML 9.0%, CSS 7.8%, Handlebars 4.0%, Java 3.6%." />
+<img src="assets/languages.svg?v=202612281640" width="100%" alt="Linguagens mais usadas por allanlealluz, por bytes de código: JavaScript 59.4%, TypeScript 11.7%, HTML 9.0%, CSS 7.8%, Handlebars 4.0%, Java 3.6%." />
 
-<img src="assets/activity.svg?v=202612272130" width="100%" alt="Atividade pública recente de allanlealluz: Pocket-Masters-Stars — atualizou o pull request #4; Beman — criou branch feat/apk-android; clc — 1 commit; C2W-SAMSUNG_Project — 1 commit; allan — 1 commit." />
+<img src="assets/activity.svg?v=202612281640" width="100%" alt="Atividade pública recente de allanlealluz: aaci-monsai-backend — 1 commit; Pocket-Masters-Stars — 1 commit; Beman — criou branch feat/apk-android; clc — 1 commit; allan — 1 commit." />
 
-<img src="assets/snake.svg?v=202612272130" width="100%" alt="Gráfico de contribuições de allanlealluz com a cobrinha" />
+<img src="assets/snake.svg?v=202612281640" width="100%" alt="Gráfico de contribuições de allanlealluz com a cobrinha" />
 
-<sub>Layout atualizado automaticamente em 27/12/2026 às 21:30 (BRT) pela GitHub Action <a href="https://github.com/allanlealluz/allanlealluz/actions/workflows/readme.yml"><code>readme.yml</code></a>.</sub>
+<sub>Layout atualizado automaticamente em 28/12/2026 às 16:40 (BRT) pela GitHub Action <a href="https://github.com/allanlealluz/allanlealluz/actions/workflows/readme.yml"><code>readme.yml</code></a>.</sub>
 
 </div>
 <!-- AUTO:END -->
