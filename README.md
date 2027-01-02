@@ -168,16 +168,16 @@ Gosto de entender o problema antes de escrever código: APIs bem modeladas, esta
 <div align="center">
 
 <a href="https://github.com/allanlealluz?tab=repositories">
-  <img src="assets/stats.svg?v=202701011403" width="100%" alt="Estatísticas públicas do GitHub de allanlealluz: 83 repositórios públicos, 68 projetos próprios, 50 estrelas recebidas e 95 seguidores." />
+  <img src="assets/stats.svg?v=202701012247" width="100%" alt="Estatísticas públicas do GitHub de allanlealluz: 83 repositórios públicos, 68 projetos próprios, 50 estrelas recebidas e 95 seguidores." />
 </a>
 
-<img src="assets/languages.svg?v=202701011403" width="100%" alt="Linguagens mais usadas por allanlealluz, por bytes de código: JavaScript 61.8%, TypeScript 10.5%, HTML 8.8%, CSS 7.7%, Handlebars 3.6%, Java 3.3%." />
+<img src="assets/languages.svg?v=202701012247" width="100%" alt="Linguagens mais usadas por allanlealluz, por bytes de código: JavaScript 62.0%, TypeScript 10.5%, HTML 8.8%, CSS 7.7%, Handlebars 3.6%, Java 3.3%." />
 
-<img src="assets/activity.svg?v=202701011403" width="100%" alt="Atividade pública recente de allanlealluz: SafeClick — atualizou o pull request #2; Pocket-Masters-Stars — 1 commit; aaci-monsai-backend — 1 commit; Beman — criou branch feat/apk-android; clc — 1 commit." />
+<img src="assets/activity.svg?v=202701012247" width="100%" alt="Atividade pública recente de allanlealluz: SafeClick — atualizou o pull request #2; Pocket-Masters-Stars — 1 commit; aaci-monsai-backend — 1 commit; Beman — criou branch feat/apk-android; clc — 1 commit." />
 
-<img src="assets/snake.svg?v=202701011403" width="100%" alt="Gráfico de contribuições de allanlealluz com a cobrinha" />
+<img src="assets/snake.svg?v=202701012247" width="100%" alt="Gráfico de contribuições de allanlealluz com a cobrinha" />
 
-<sub>Layout atualizado automaticamente em 01/01/2027 às 14:03 (BRT) pela GitHub Action <a href="https://github.com/allanlealluz/allanlealluz/actions/workflows/readme.yml"><code>readme.yml</code></a>.</sub>
+<sub>Layout atualizado automaticamente em 01/01/2027 às 22:47 (BRT) pela GitHub Action <a href="https://github.com/allanlealluz/allanlealluz/actions/workflows/readme.yml"><code>readme.yml</code></a>.</sub>
 
 </div>
 <!-- AUTO:END -->
